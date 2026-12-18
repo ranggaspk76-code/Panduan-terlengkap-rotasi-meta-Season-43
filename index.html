@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Katalog Hero Meta & Panduan Combo Skill Mobile Legends Season 43 - Edisi Eksklusif Ranked & Competitive.">
+    <meta name="theme-color" content="#07090e">
+    <title>MLBB Season 43 Meta & Combo Matrix | Competitive Hub</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-deep: #07090e;
+            --bg-card: #0f1422;
+            --bg-card-hover: #161c2e;
+            --bg-surface: #131929;
+            --border-subtle: #1e293b;
+            --border-glow: rgba(0, 242, 254, 0.35);
+
+            --accent-cyan: #00f2fe;
+            --accent-blue: #4facfe;
+            --accent-purple: #8b5cf6;
+            --accent-gold: #fbbf24;
+            --accent-red: #f43f5e;
+            --accent-green: #10b981;
+
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+
+            --tier-ss-plus: #f43f5e;
+            --tier-ss: #fb923c;
+            --tier-s: #facc15;
+            
+            --font-display: 'Orbitron', sans-serif;
+            --font-body: 'Plus Jakarta Sans', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            background-image: 
+                radial-gradient(circle at 10% 10%, rgba(139, 92, 246, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 90% 90%, rgba(0, 242, 254, 0.08) 0%, transparent 40%);
+            background-attachment: fixed;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            padding-bottom: 60px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Top Navigation Bar */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 28px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+            font-weight: 900;
+            color: #000;
+            font-family: var(--font-display);
+        }
+
+        .brand-text {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #ffffff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .patch-badge {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(0, 242, 254, 0.08);
+            border: 1px solid rgba(0, 242, 254, 0.3);
+            color: var(--accent-cyan);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-cyan);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--accent-cyan);
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.8); }
+        }
+
+        /* Banner & Counters */
+        .hero-banner {
+            text-align: center;
+            padding: 30px 20px 20px;
+            margin-bottom: 28px;
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #ffffff 30%, var(--accent-cyan) 80%, var(--accent-purple) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            max-width: 780px;
+            margin: 0 auto 24px;
+        }
+
+        .stat-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .stat-badge {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .stat-badge strong {
+            color: var(--accent-cyan);
+            font-family: var(--font-mono);
+        }
+
+        /* Control Panel */
+        .control-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1 1 280px;
+        }
+
+        .search-box input {
+            width: 100%;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 12px 16px 12px 42px;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 12px rgba(0, 242, 254, 0.25);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            fill: var(--text-muted);
+            width: 18px;
+            height: 18px;
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            color: var(--text-primary);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 15px rgba(79, 172, 254, 0.3);
+        }
+
+        /* Matrix Table Styling */
+        .table-wrapper {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            overflow-x: auto;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            min-width: 1100px;
+        }
+
+        thead {
+            background: var(--bg-surface);
+            border-bottom: 2px solid var(--border-subtle);
+        }
+
+        th {
+            padding: 18px 20px;
+            font-family: var(--font-display);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid var(--border-subtle);
+            transition: background 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background: var(--bg-card-hover);
+        }
+
+        td {
+            padding: 20px;
+            vertical-align: middle;
+        }
+
+        /* Hero Cell */
+        .hero-profile {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .hero-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: #1a2234;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            border: 2px solid var(--border-subtle);
+            flex-shrink: 0;
+        }
+
+        .hero-identity {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero-title-name {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--text-primary);
+        }
+
+        .hero-spec {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Badges */
+        .tier-badge {
+            font-family: var(--font-display);
+            font-size: 0.72rem;
+            font-weight: 800;
+            padding: 4px 9px;
+            border-radius: 6px;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .tier-ss-plus {
+            background: rgba(244, 63, 94, 0.15);
+            color: var(--tier-ss-plus);
+            border: 1px solid var(--tier-ss-plus);
+        }
+
+        .tier-ss {
+            background: rgba(251, 146, 60, 0.15);
+            color: var(--tier-ss);
+            border: 1px solid var(--tier-ss);
+        }
+
+        .tier-s {
+            background: rgba(250, 204, 21, 0.15);
+            color: var(--tier-s);
+            border: 1px solid var(--tier-s);
+        }
+
+        .lane-chip {
+            background: #182236;
+            color: #93c5fd;
+            border: 1px solid #233554;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        /* Combo Key-Cap Visualizer */
+        .combo-track {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: nowrap;
+        }
+
+        .key-cap {
+            background: #141c2d;
+            border: 1px solid #2b3956;
+            color: #e2e8f0;
+            padding: 5px 9px;
+            border-radius: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            white-space: nowrap;
+        }
+
+        .key-cap.ult {
+            background: linear-gradient(135deg, rgba(244, 63, 94, 0.25), rgba(139, 92, 246, 0.25));
+            border-color: var(--accent-red);
+            color: #fda4af;
+        }
+
+        .key-cap.flicker {
+            background: rgba(251, 191, 36, 0.15);
+            border-color: var(--accent-gold);
+            color: #fde047;
+        }
+
+        .arrow-sep {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        /* Performance Stat Bars */
+        .stat-block {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-width: 140px;
+        }
+
+        .stat-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .stat-bar {
+            width: 100%;
+            height: 5px;
+            background: #1b2438;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .stat-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue));
+        }
+
+        /* Tactics & Copy Action */
+        .tactics-box {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            max-width: 320px;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .copy-btn:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+            background: rgba(0, 242, 254, 0.05);
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #141c2e;
+            border: 1px solid var(--accent-cyan);
+            color: #fff;
+            padding: 14px 22px;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            box-shadow: 0 10px 30px rgba(0, 242, 254, 0.25);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateY(120px);
+            opacity: 0;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 999;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 30px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 16px;
+                align-items: flex-start;
+            }
+            .control-panel {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .filter-group {
+                overflow-x: auto;
+                padding-bottom: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Navigation Header -->
+        <nav class="navbar">
+            <a href="#" class="brand-logo">
+                <div class="brand-icon">S43</div>
+                <div class="brand-text">MLBB META MATRIX</div>
+            </a>
+            <div class="patch-badge">
+                <div class="pulse-dot"></div>
+                PATCH 1.9.X &bull; SEASON 43 COMPETITIVE
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero-banner">
+            <h1 class="hero-title">TIER LIST & COMBO MATRIX</h1>
+            <p class="hero-desc">Panduan terlengkap rotasi meta Season 43: Dilengkapi hero invader bush seperti Hilda, inisiator teamfight Tigreal & Chou, duelis EXP Lane, dan urutan tombol combo instan.</p>
+            <div class="stat-grid">
+                <div class="stat-badge">Total Hero Terpantau: <strong>12 Meta</strong></div>
+                <div class="stat-badge">Buff Spesial: <strong>EXP Minion & Sustain</strong></div>
+                <div class="stat-badge">Prioritas: <strong>Ranked Mythic+</strong></div>
+            </div>
+        </header>
+
+        <!-- Filters & Search Control -->
+        <section class="control-panel">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                <input type="text" id="searchInput" placeholder="Cari Hero (contoh: Hilda, Paquito, Suyou)..." onkeyup="filterTable()">
+            </div>
+            <div class="filter-group">
+                <button class="filter-btn active" onclick="setRoleFilter('all', this)">Semua Role</button>
+                <button class="filter-btn" onclick="setRoleFilter('EXP', this)">EXP Lane</button>
+                <button class="filter-btn" onclick="setRoleFilter('Jungle', this)">Jungle</button>
+                <button class="filter-btn" onclick="setRoleFilter('Mid', this)">Mid Lane</button>
+                <button class="filter-btn" onclick="setRoleFilter('Gold', this)">Gold Lane</button>
+                <button class="filter-btn" onclick="setRoleFilter('Roam', this)">Roam</button>
+            </div>
+        </section>
+
+        <!-- Interactive Table -->
+        <main class="table-wrapper">
+            <table id="metaTable">
+                <thead>
+                    <tr>
+                        <th>Hero Profile</th>
+                        <th>Lane & Tier</th>
+                        <th>Urutan Combo Skill</th>
+                        <th>Impact / Difficulty</th>
+                        <th>Strategi & Eksekusi</th>
+                        <th>Spell & Emblem</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <!-- 1. HILDA (TAMBAHAN UTAMA) -->
+                    <tr data-role="Roam EXP" data-name="hilda">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-red); border-color: rgba(244,63,94,0.4);">HD</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Hilda</span>
+                                    <span class="hero-spec">Fighter / Tank</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Roam / EXP</span>
+                                <span class="tier-badge tier-ss-plus">TIER SS+</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">Bush (Shield)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1 (Sprint)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (3x Strike)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('Bush (Shield) -> S1 (Sprint & Silence) -> S2 x3 (Rontokkan Armor) -> ULT (Max Stack Execute)')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Invade/Regen:</span><span>98%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Easy</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Kunci utama mengacaukan jungler lawan di early game Season 43. Manfaatkan regenerasi semak, hantamkan S1 untuk kecepatan gerak, runtuhkan armor dengan 3 pukulan S2, lalu tebas dengan Ultimate stack penuh.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Sprint / Petrify</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Tank (Brave Smite / Concussive)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 2. PAQUITO (TAMBAHAN) -->
+                    <tr data-role="EXP Jungle" data-name="paquito">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-gold);">PQ</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Paquito</span>
+                                    <span class="hero-spec">Fighter</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">EXP / Jungle</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">Enhanced S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">Enhanced ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S2 -> Champ S2 -> ULT -> Champ ULT -> S1 (Shield)')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Burst/Mobility:</span><span>96%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Hard</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Kumpulkan 2-3 bar <em>Champ Stance</em>. Terjang dengan double S2 untuk menutup jarak, jebol formasi musuh dengan double Ultimate (dorong + uppercut airborne), dan akhiri dengan perisai tebal S1.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Flicker / Retribution</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Fighter (Quantum Charge)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 3. TIGREAL (TAMBAHAN) -->
+                    <tr data-role="Roam" data-name="tigreal">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-cyan);">TG</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Tigreal</span>
+                                    <span class="hero-spec">Tank</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Roam</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap flicker">Flicker</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Push)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Knockup)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('Flicker -> S2 (Dorong ke Belakang) -> S2 (Knock-up) -> ULT Implosion')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Area CC Lock:</span><span>99%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 99%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Medium</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Inisiator teamfight penentu kemenangan rank. Gunakan Flicker kejutan langsung ke belakang musuh, dorong mereka ke arah tim menggunakan S2, luncurkan airborne, lalu kunci seluruh lawan dengan Ultimate Implosion.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Tank (Tenacity)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 4. HARITH (TAMBAHAN) -->
+                    <tr data-role="Gold Mid" data-name="harith">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-purple);">HT</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Harith</span>
+                                    <span class="hero-spec">Mage</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Gold / Mid</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S2 (Shield)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">Enhanced BA</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1 + [S2/BA Loop]</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S2 -> BA -> ULT Zaman Force -> S1 -> Loop [S2 + BA Dash Spam]')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>DPS Sustained:</span><span>97%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 97%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Hard</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Sangat dominan di Gold Lane Season 43 berkat magic damage kritikal. Letakkan pedang <em>Zaman Force</em>, terus manfaatkan cooldown reduction instan pada Skill 2 untuk dash tanpa henti menghindari serangan lawan.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Purify / Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Mage (Impure Rage / Bargain)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 5. CLAUDE (TAMBAHAN) -->
+                    <tr data-role="Gold" data-name="claude">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-gold);">CD</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Claude</span>
+                                    <span class="hero-spec">Marksman</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Gold Lane</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S1 (Stack 10)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Deploy)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Swap)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT + Spell</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S1 Max Stack -> S2 Bayangan -> Swap S2 -> ULT Blazing Duet + Vengeance')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Teamfight AOE:</span><span>98%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Hard</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Kumpulkan tumpukan pasif melalui Skill 1. Lepaskan Dexter (S2) mendekati barisan belakang musuh, tukar posisi sekejap, lalu aktifkan Blazing Duet berbarengan dengan Vengeance untuk memusnahkan backline musuh.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Vengeance / Sprint</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Marksman (Weakness Finder)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 6. CHOU (TAMBAHAN) -->
+                    <tr data-role="Roam EXP" data-name="chou">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-cyan);">CH</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Chou</span>
+                                    <span class="hero-spec">Fighter</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Roam / EXP</span>
+                                <span class="tier-badge tier-s">TIER S</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S1 (2x)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Dash)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1 (Knockup)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT + Flicker</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S1 x2 -> S2 Immune -> S1 Knockup -> ULT Insec + Flicker')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Pick-off:</span><span>95%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Very Hard</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Gunakan 2 fase pertama S1 untuk persiapan. Hindari CC musuh dengan S2 (immune), jatuhkan knock-up S1 ke-3, lalu eksekusi combo "Insec Kick" dengan menendang musuh + Flicker ke arah rekan kita.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Tank / Assassin (High and Dry)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 7. DORI (HERO BARU) -->
+                    <tr data-role="Mid Roam" data-name="dori">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar">DR</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Dori</span>
+                                    <span class="hero-spec">Mage / Support</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Mid / Roam</span>
+                                <span class="tier-badge tier-ss-plus">NEW &bull; SS+</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S2 (CC)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">Passive BA</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S2 -> ULT -> S1 -> Pasif Basic Attack')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Teamfight:</span><span>98%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 98%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Medium</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Hero baru prioritas draft pick S43. Kunci target menggunakan jebakan Skill 2, timpa dengan Ultimate area burst luas, lalu selesaikan eliminasi menggunakan Skill 1 dan serangan pasif.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Flicker / Purify</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Mage (Impure Rage)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 8. SUYOU -->
+                    <tr data-role="Jungle EXP" data-name="suyou">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-red); border-color: rgba(244,63,94,0.4);">SY</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Suyou</span>
+                                    <span class="hero-spec">Assassin / Fighter</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Jungle / EXP</span>
+                                <span class="tier-badge tier-ss-plus">TIER SS+</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">Hold S1</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">Tap S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">BA</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('Hold S1 -> Tap S2 -> ULT -> Basic Attack')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Burst:</span><span>95%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 95%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Hard</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Manfaatkan Hold Skill 1 dari semak-semak untuk melesat jarak jauh menembus pertahanan, sambung sekejap dengan Tap S2 berkecepatan tinggi, dan akhiri dengan eksekusi Ultimate.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Retribution / Petrify</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Assassin (Killing Spree)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 9. NOLAN -->
+                    <tr data-role="Jungle" data-name="nolan">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-purple);">NL</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Nolan</span>
+                                    <span class="hero-spec">Assassin</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Jungle</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">S1 + S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">Enhanced BA</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Out)</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('S1 + S2 -> Enhanced BA -> ULT -> S2 Out')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Agility:</span><span>96%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 96%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Medium</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Kombinasikan silangan garis S1 + S2 untuk ledakan retakan dimensi kosmis. Gunakan Enhanced BA untuk menarik lawan, selesaikan dengan burst Ultimate, lalu mundur aman dengan S2.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Ice Retribution</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Assassin (Seasoned Hunter)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 10. RUBY -->
+                    <tr data-role="EXP Roam" data-name="ruby">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-gold);">RB</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Ruby</span>
+                                    <span class="hero-spec">Fighter / Tank</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">EXP Lane</span>
+                                <span class="tier-badge tier-ss">TIER SS</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">+</span>
+                                <span class="key-cap flicker">Flicker</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('ULT + Flicker -> S2 -> S1 -> Passive Jump')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Sustain/CC:</span><span>94%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 94%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Easy-Med</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Penguasa EXP Lane pasca pembaruan minion Season 43. Tarik gerombolan musuh dengan Ultimate + Flicker ke belakang/turret, kunci dengan stun S2, lalu slow dengan S1 sambil melompat lifesteal.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Fighter (Festival of Blood)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 11. FREYA -->
+                    <tr data-role="EXP" data-name="freya">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-purple);">FR</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Freya</span>
+                                    <span class="hero-spec">Fighter</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">EXP Lane</span>
+                                <span class="tier-badge tier-s">TIER S</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S1 (Lompat)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">BA Spam</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('ULT -> S1 (Jump) -> S2 -> Spam BA & S2 Airborne')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Brawling:</span><span>93%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 93%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Easy</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Aktifkan wujud Valkyrie Ultimate sebelum melompat. Terjang musuh dengan S1, lalu rotasikan Skill 2 secara berantai untuk serangan beruntun hingga musuh terlempar ke udara (*knock-up*).</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Inspire / Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Fighter (War Cry)</div>
+                        </td>
+                    </tr>
+
+                    <!-- 12. BRUNO -->
+                    <tr data-role="Gold" data-name="bruno">
+                        <td>
+                            <div class="hero-profile">
+                                <div class="hero-avatar" style="color: var(--accent-green);">BR</div>
+                                <div class="hero-identity">
+                                    <span class="hero-title-name">Bruno</span>
+                                    <span class="hero-spec">Marksman</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div style="display: flex; flex-direction: column; gap: 6px;">
+                                <span class="lane-chip">Gold Lane</span>
+                                <span class="tier-badge tier-s">TIER S</span>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="combo-track">
+                                <span class="key-cap">Stack S1</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">S2 (Slide)</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap ult">ULT</span>
+                                <span class="arrow-sep">&rarr;</span>
+                                <span class="key-cap">BA Spam</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyCombo('Stack S1 -> S2 Stun -> ULT -> Critical BA Spam')">Salin Combo</button>
+                        </td>
+                        <td>
+                            <div class="stat-block">
+                                <div class="stat-row"><span>Late DPS:</span><span>97%</span></div>
+                                <div class="stat-bar"><div class="stat-fill" style="width: 97%;"></div></div>
+                                <div class="stat-row"><span>Difficulty:</span><span>Easy</span></div>
+                            </div>
+                        </td>
+                        <td>
+                            <p class="tactics-box">Pertahankan putaran 2 bola S1 sebelum perang. Luncurkan slide S2 jika ada musuh mendekat, pantulkan Ultimate di kerumunan tim lawan, lalu sapu mereka dengan tembakan kritikal masif.</p>
+                        </td>
+                        <td>
+                            <div style="font-size: 0.85rem; font-weight: 600;">Purify / Flicker</div>
+                            <div style="font-size: 0.75rem; color: var(--text-muted);">Marksman (Quantum Charge)</div>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Database Meta Hero & Matrix Combo Mobile Legends Season 43 &bull; Dibuat untuk panduan Ranked Mythic & Turnamen</p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener">Dokumentasi GitHub</a>
+                <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Kembali ke Atas</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast Notification Element -->
+    <div id="toast" class="toast">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        <span id="toastText">Urutan combo berhasil disalin!</span>
+    </div>
+
+    <!-- Interactive Script -->
+    <script>
+        let currentRole = 'all';
+
+        function setRoleFilter(role, btnElement) {
+            currentRole = role;
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            btnElement.classList.add('active');
+            filterTable();
+        }
+
+        function filterTable() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const rows = document.querySelectorAll('#metaTable tbody tr');
+
+            rows.forEach(row => {
+                const name = row.getAttribute('data-name').toLowerCase();
+                const roles = row.getAttribute('data-role');
+                const rowText = row.innerText.toLowerCase();
+
+                const matchesQuery = name.includes(query) || rowText.includes(query);
+                const matchesRole = (currentRole === 'all') || roles.includes(currentRole);
+
+                if (matchesQuery && matchesRole) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        }
+
+        function copyCombo(comboText) {
+            navigator.clipboard.writeText(comboText).then(() => {
+                showToast(`Combo disalin: ${comboText}`);
+            }).catch(err => {
+                console.error('Gagal menyalin:', err);
+            });
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastText = document.getElementById('toastText');
+            toastText.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2600);
+        }
+    </script>
+</body>
+</html>
